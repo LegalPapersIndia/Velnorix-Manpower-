@@ -15,7 +15,7 @@ function ImageBox({ name, alt, icon: Icon, className = "" }) {
   const src = getAsset(name);
   return (
     <div
-      className={`relative overflow-hidden bg-gradient-to-br from-navy-light to-navy-dark ${className}`}
+      className={`relative overflow-hidden bg-linear-to-br from-navy-light to-navy-dark ${className}`}
     >
       {src ? (
         <img
@@ -57,7 +57,7 @@ export default function AboutPreview() {
             name="about-office"
             alt="Velnorix team at work"
             icon={Building2}
-            className="relative aspect-[4/5] w-[80%] rounded-3xl shadow-2xl shadow-navy/20"
+            className="relative aspect-4/5 w-[80%] rounded-3xl shadow-2xl shadow-navy/20"
           />
 
           {/* Secondary image */}
@@ -74,7 +74,7 @@ export default function AboutPreview() {
             transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
             className="absolute right-0 top-8 flex items-center gap-3 rounded-2xl border border-gold/30 bg-navy px-4 py-3 shadow-2xl shadow-navy/30 sm:right-2"
           >
-            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-gold to-gold-light">
+            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-linear-to-br from-gold to-gold-light">
               <MapPin size={20} className="text-navy" />
             </div>
             <div className="leading-tight">

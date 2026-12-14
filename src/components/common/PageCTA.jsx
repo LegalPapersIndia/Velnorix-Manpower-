@@ -16,7 +16,7 @@ export default function PageCTA({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-60px" }}
           transition={{ duration: 0.7, ease: "easeOut" }}
-          className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-navy-dark via-navy to-navy-light px-6 py-10 sm:px-12 sm:py-12"
+          className="relative overflow-hidden rounded-3xl bg-linear-to-r from-navy-dark via-navy to-navy-light px-6 py-10 sm:px-12 sm:py-12"
         >
           <div className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-gold/25 blur-3xl" />
 
@@ -31,7 +31,7 @@ export default function PageCTA({
             <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
               <Link
                 to="/contact"
-                className="group inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-gold to-gold-light px-7 py-3.5 font-semibold text-navy shadow-xl shadow-gold/25 transition-all hover:shadow-gold/50"
+                className="group inline-flex items-center justify-center gap-2 rounded-full bg-linear-to-r from-gold to-gold-light px-7 py-3.5 font-semibold text-navy shadow-xl shadow-gold/25 transition-all hover:shadow-gold/50"
               >
                 Get a Free Quote
                 <ArrowRight

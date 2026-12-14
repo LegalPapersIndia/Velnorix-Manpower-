@@ -38,7 +38,7 @@ export default function DryFruitsHighlight() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}
           transition={{ duration: 0.8, ease: "easeOut" }}
-          className="relative grid overflow-hidden rounded-[2rem] bg-gradient-to-br from-olive via-[#2e4a22] to-navy-dark shadow-2xl shadow-navy/20 lg:grid-cols-2"
+          className="relative grid overflow-hidden rounded-4xl bg-linear-to-br from-olive via-[#2e4a22] to-navy-dark shadow-2xl shadow-navy/20 lg:grid-cols-2"
         >
           {/* Content */}
           <div className="relative z-10 flex flex-col justify-center p-8 sm:p-12 lg:p-14">
@@ -73,7 +73,7 @@ export default function DryFruitsHighlight() {
             <div className="mt-9 flex flex-col gap-4 sm:flex-row">
               <Link
                 to="/shop"
-                className="group inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-gold to-gold-light px-8 py-3.5 font-semibold text-navy shadow-xl shadow-gold/25 transition-all hover:shadow-gold/50"
+                className="group inline-flex items-center justify-center gap-2 rounded-full bg-linear-to-r from-gold to-gold-light px-8 py-3.5 font-semibold text-navy shadow-xl shadow-gold/25 transition-all hover:shadow-gold/50"
               >
                 Shop All Dry Fruits
                 <ArrowRight
@@ -94,7 +94,7 @@ export default function DryFruitsHighlight() {
           </div>
 
           {/* Image */}
-          <div className="relative min-h-[260px] lg:min-h-[460px]">
+          <div className="relative min-h-65 lg:min-h-115">
             {banner ? (
               <img
                 src={banner}
@@ -109,7 +109,7 @@ export default function DryFruitsHighlight() {
               </div>
             )}
             {/* Fade into content side */}
-            <div className="absolute inset-0 bg-gradient-to-t from-[#2e4a22]/70 via-transparent to-transparent lg:bg-gradient-to-r lg:from-[#2e4a22] lg:via-[#2e4a22]/10 lg:to-transparent" />
+            <div className="absolute inset-0 bg-linear-to-t from-[#2e4a22]/70 via-transparent to-transparent lg:bg-linear-to-r lg:from-[#2e4a22] lg:via-[#2e4a22]/10 lg:to-transparent" />
           </div>
         </motion.div>
 

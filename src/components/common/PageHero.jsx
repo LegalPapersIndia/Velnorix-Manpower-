@@ -14,7 +14,7 @@ export default function PageHero({
   const bg = image ? getAsset(image) : null;
 
   return (
-    <section className="relative isolate overflow-hidden bg-gradient-to-br from-navy-dark via-navy to-navy-light pb-28 pt-36 sm:pt-40 lg:pb-36 lg:pt-48">
+    <section className="relative isolate overflow-hidden bg-linear-to-br from-navy-dark via-navy to-navy-light pb-28 pt-36 sm:pt-40 lg:pb-36 lg:pt-48">
       {/* Background image */}
       {bg && (
         <img
@@ -27,7 +27,7 @@ export default function PageHero({
       <div
         className={`absolute inset-0 -z-10 ${
           bg
-            ? "bg-gradient-to-r from-navy-dark/90 via-navy-dark/75 to-navy-dark/45"
+            ? "bg-linear-to-r from-navy-dark/90 via-navy-dark/75 to-navy-dark/45"
             : ""
         }`}
       />
@@ -94,7 +94,7 @@ export default function PageHero({
 
       {/* Bottom wave into cream */}
       <svg
-        className="absolute bottom-0 left-0 h-[50px] w-full fill-cream sm:h-[80px] lg:h-[100px]"
+        className="absolute bottom-0 left-0 h-12.5 w-full fill-cream sm:h-20 lg:h-25"
         viewBox="0 0 1440 120"
         preserveAspectRatio="none"
         aria-hidden="true"

@@ -24,7 +24,7 @@ function ScrollToTop() {
 // Temporary placeholder for pages not built yet
 function ComingSoon({ title }) {
   return (
-    <section className="flex min-h-screen items-center justify-center bg-gradient-to-br from-navy to-navy-dark px-6 text-center">
+    <section className="flex min-h-screen items-center justify-center bg-linear-to-br from-navy to-navy-dark px-6 text-center">
       <h1 className="font-display text-3xl font-bold text-white sm:text-5xl">
         {title} <span className="text-gold">- Coming Soon</span>
       </h1>
@@ -47,8 +47,6 @@ export default function App() {
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="*" element={<NotFound />} />
-          
-         
         </Routes>
       </main>
       <Footer />
